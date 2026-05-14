@@ -1,0 +1,5 @@
+clip,expected_violation_type,predicted_violation_type,expected_plate,predicted_plate,tp,fp,fn,exact_plate_match,char_accuracy,processing_fps,case_latency_ms
+light_001.mp4,red_light,,0JU1783,,0,0,1,0,0.0,13.834170517384969,
+light_002.mp4,none,,0JU1783,,0,0,0,0,0.0,13.908603690703613,
+oncoming_001.mp4,oncoming_lane,,0JU1783,,0,0,1,0,0.0,13.554780011579254,
+negative_001.mp4,none,,none,,0,0,0,0,0.0,13.480407999646115,

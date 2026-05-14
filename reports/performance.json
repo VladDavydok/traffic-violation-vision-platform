@@ -1,0 +1,14 @@
+{
+  "generated_at_utc": "2026-05-14T13:52:30.729031+00:00",
+  "average_fps": "not_measured",
+  "frame_processing_ms_p50": "not_measured",
+  "frame_processing_ms_p95": "not_measured",
+  "api_upload_ms_p50": 33.58180000032007,
+  "api_upload_ms_p95": 43.95899999963149,
+  "case_availability_ms_p50": 3.265299999839044,
+  "case_availability_ms_p95": 18.8865000000078,
+  "resources": {
+    "cpu_percent": 7.7,
+    "gpu": "not_measured"
+  }
+}

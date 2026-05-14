@@ -1,0 +1,5 @@
+clip,expected_violation_type,expected_plate,lighting_condition,notes
+light_001.mp4,red_light,0JU1783,day,"Expected violation"
+light_002.mp4,none,0JU1783,day,"No expected violation"
+oncoming_001.mp4,oncoming_lane,0JU1783,day,"Expected violation"
+negative_001.mp4,none,none,day,"No expected violation"

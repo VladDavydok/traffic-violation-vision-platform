@@ -1,0 +1,26 @@
+{
+  "violation_types": {
+    "red_light": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    },
+    "oncoming_lane": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    }
+  },
+  "ocr": {
+    "samples": 4,
+    "exact_accuracy": 0.0,
+    "character_accuracy": 0.0
+  },
+  "generated_at_utc": "2026-05-14T13:50:28.760703+00:00"
+}

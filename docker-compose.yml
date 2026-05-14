@@ -1,0 +1,54 @@
+services:
+  db:
+    image: postgres:16-alpine
+    container_name: violations-db
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: violations
+      POSTGRES_USER: violations
+      POSTGRES_PASSWORD: violations
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U violations -d violations"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+    volumes:
+      - db_data:/var/lib/postgresql/data
+
+  api:
+    build:
+      context: ./dashboard_api
+    container_name: violations-api
+    restart: unless-stopped
+    env_file:
+      - ./.env.api
+    depends_on:
+      db:
+        condition: service_healthy
+    volumes:
+      - media_data:/data/media
+    ports:
+      - "8081:8081"
+
+  dashboard:
+    build:
+      context: ./dashboard_frontend
+    container_name: violations-dashboard
+    restart: unless-stopped
+    depends_on:
+      - api
+    ports:
+      - "8080:80"
+
+  adminer:
+    image: adminer:4-standalone
+    container_name: violations-adminer
+    restart: unless-stopped
+    depends_on:
+      - db
+    ports:
+      - "8082:8080"
+
+volumes:
+  db_data:
+  media_data:
